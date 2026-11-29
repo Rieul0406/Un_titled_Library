@@ -7,8 +7,10 @@ using namespace std;
 using namespace atcoder;
 #ifdef LOCAL
 #define debug(x) std::cerr << x
+#define delist(x) {for(auto& i : x){std::cerr << i << ' ';} std::cerr << '\n';}
 #else
-#define debug(x)
+#define debug(x)  
+#define delist(x)  
 #endif
 using ll = long long;
 using ull = unsigned long long;
